@@ -1,23 +1,35 @@
 //#region Setup
 const Discord = require("discord.js");
 const fs = require("fs");
-
+ 
 require("dotenv").config(); // Asegurar token
-const client = new Discord.Client();
+const client = new Discord.Client({partials : ["Message","Channel","REACTION"]});
 
 const Pref ="-r " 
 
 //#endregion
 
 //#region Para separar los comandos del index
-client.commands = new Discord.Collection();
 
+client.commands = new Discord.Collection();
+/*
 const commandFiles = fs.readdirSync(`./commands`).filter(file => file.endsWith(".js") );
 for (const file of commandFiles){
     const command = require(`./commands/${file}`);
 
     client.commands.set(command.name, command);
 }
+*/
+client.events = new Discord.Collection()
+    var handler = [`command_handler`,`event_handler`];
+    for (let i = 0; i < handler.length; i++) {
+        require(`./handlers/${handler[i]}`)(client, Discord);
+    }
+/*[`command_handler`,`event_handler`].forEach(handler => {
+    require(`./handlers/${handler}`)(client, Discord);
+});*/
+
+
 //#endregion
 
 //#region Variables
@@ -35,8 +47,8 @@ var Varcomands = [
 ]
 //#endregion
 
-//#region  Eventos 
-client.once("ready", function () {
+//#region  Eventos viejos
+/*client.on("ready", function () {
     console.log(`Esta vivo`);
 });
 client.on("message", function (msg) {
@@ -55,7 +67,8 @@ function Comandos(command,msg,args) {
             client.commands.get(Varcomands[i].Namcom).execute(msg,args);
         }
     }
-}
+}*/
 //#endregion
+
 
 client.login(process.env.DISCORD_TOKEN);

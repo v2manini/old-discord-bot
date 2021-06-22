@@ -1,7 +1,7 @@
 module.exports = {
     name : "unmuted",
     Descrip : "",
-    execute (msg,args) {
+    execute (client,msg,args,Discord) {
         const target = msg.mentions.users.first();
         if(target){
             let mainRole = msg.guild.roles.cache.get('845779322563723315');

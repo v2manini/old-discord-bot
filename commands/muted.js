@@ -2,7 +2,7 @@ const ms = require('ms');
 module.exports = {
     name : "muted",
     Descrip : "",
-    execute (msg,args) {
+    execute (client,msg,args,Discord) {
         const target = msg.mentions.users.first();
         if (target) {
  

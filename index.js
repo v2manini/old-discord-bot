@@ -5,13 +5,14 @@ const fs = require("fs");
 require("dotenv").config(); // Asegurar token
 const client = new Discord.Client({partials : ["Message","Channel","REACTION"]});
 
-const Pref ="-r " 
+client.events = new Discord.Collection()
+
+client.commands = new Discord.Collection();
+
 
 //#endregion
 
 //#region Para separar los comandos del index
-
-client.commands = new Discord.Collection();
 /*
 const commandFiles = fs.readdirSync(`./commands`).filter(file => file.endsWith(".js") );
 for (const file of commandFiles){
@@ -20,16 +21,14 @@ for (const file of commandFiles){
     client.commands.set(command.name, command);
 }
 */
-client.events = new Discord.Collection()
+
+//#endregion
+
+//#region Enventos nuevos
     var handler = [`command_handler`,`event_handler`];
     for (let i = 0; i < handler.length; i++) {
         require(`./handlers/${handler[i]}`)(client, Discord);
     }
-/*[`command_handler`,`event_handler`].forEach(handler => {
-    require(`./handlers/${handler}`)(client, Discord);
-});*/
-
-
 //#endregion
 
 //#region Variables

@@ -6,5 +6,12 @@ module.exports = function (Discord,client,msg) {
     const cmd = args.shift().toLocaleLowerCase();
 
     const command = client.commands.get(cmd);
-    if(command) command.execute(client,msg,args,Discord)
+    if(command) {
+       try {
+        command.execute(client,msg,args,Discord)
+       } catch(err) {
+        msg.reply("Se fueron los Hámsteres");
+        console.log(err);
+       }
+    }
 }

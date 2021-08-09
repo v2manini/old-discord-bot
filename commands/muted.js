@@ -1,5 +1,5 @@
-const ms = require('ms');
-
+    const ms = require('ms');
+    
     var Roles = require("../json/RolesManager.json"); //Roles desde JSON
     Roles = JSON.stringify(Roles);
     Roles = JSON.parse(Roles);

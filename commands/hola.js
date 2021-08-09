@@ -1,8 +1,7 @@
 module.exports = {
     name : "hola",
     Descrip : "",
-    execute (msg,args) {
+    execute (client,msg,args,Discord) {
         msg.channel.send("Que virgo sos");
-
     }
 }

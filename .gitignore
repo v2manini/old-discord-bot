@@ -1,3 +1,4 @@
 node_modules
 turn-on-fast.bat
 turn-on.bat
+.env

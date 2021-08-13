@@ -3,6 +3,7 @@ const Discord = require("discord.js");
 const fs = require("fs");
  
 require("dotenv").config(); // Asegurar token
+
 const client = new Discord.Client({partials : ["Message","Channel","REACTION"]});
 
 client.events = new Discord.Collection()

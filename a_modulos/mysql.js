@@ -2,6 +2,9 @@ var mysql = require("mysql2/promise");
 
 require("dotenv").config(); // Asegurar token
 
+//var MySQL = require('./modulos/mysql'); //Añado el archivo mysql.js presente en la carpeta módulos
+//let notDeportes = await MySQL.Realizar_Query("select * from textos where categoria = 'Deporte';");
+
 var SQL_Config_Data =
 {
 	host: process.env.MYSQL_HOST,
@@ -23,6 +26,7 @@ async function Realizar_Query(query){
 	catch(err)
 	{
 		console.log(err);
+		
 	}
 	finally
 	{

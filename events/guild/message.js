@@ -5,7 +5,7 @@ module.exports = function (Discord,client,msg) {
     const args = msg.content.slice(Pref.length).split(/ +/);
     const cmd = args.shift().toLocaleLowerCase();
 
-    const command = client.commands.get(cmd);
+    const command = client.commands.get(cmd) ||client.commands.find(a => a.aliases && a.aliases.includes(cmd));
     if(command) {
        try {
         command.execute(client,msg,args,Discord)

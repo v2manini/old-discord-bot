@@ -27,3 +27,4 @@ function CreateDiscordEmbled(color,titulo,url,autor,desc,Thumbnail,Image,setFoot
 
 exports.CreateDiscordEmbled = CreateDiscordEmbled;
 */
+

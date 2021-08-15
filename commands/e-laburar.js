@@ -23,7 +23,7 @@ var MySQL = require('../a_modulos/mysql');
                     let MontoFinal = Number(MontoAct) +Number(Monto);
                     //---console.log("Monto final: ",MontoFinal);
                     await MySQL.Realizar_Query(`update cuentas set Billetera = ${MontoFinal} where Id_usuario =  ${Res[i].Id_usuario};`);  
-                   return msg.reply(`Tu pago es de $${Monto}`);
+                   return msg.reply(`Tu pago es de **$${Monto}**`);
                 }
             }
             msg.reply(`No se ha podido realizar el pago`);

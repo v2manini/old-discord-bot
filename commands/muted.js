@@ -1,9 +1,10 @@
+//#region SetUp
     const ms = require('ms');
-    
     var Roles = require("../json/RolesManager.json"); //Roles desde JSON
     Roles = JSON.stringify(Roles);
     Roles = JSON.parse(Roles);
-
+    
+//#endregion
 module.exports = {
     name : "muted",
     Descrip : "",

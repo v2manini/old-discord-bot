@@ -14,5 +14,10 @@
     {
       "Nombre": "Votante",
       "Rol_id": ""
+    },
+    {
+      "Nombre": "Consul",
+      "Rol_id": ""
     }
+    
   ]

@@ -5,6 +5,7 @@ Roles = JSON.parse(Roles);
 module.exports = {
     name : "vote",
     Descrip : "Permite votar",
+    aliases : ["votar","vote","v-vote"],
         execute (client,msg,args,Discord) {
             msg.channel.send("Funca");
         }

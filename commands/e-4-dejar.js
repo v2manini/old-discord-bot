@@ -27,9 +27,9 @@ var MySQL = require('../a_modulos/mysql');
             }
         }
             if(isNaN(args[0])) return msg.reply(`No ingresaste un número duro`);
-            if(args[0] <= 0) return msg.reply(`Estas bien duro che `);
+            if(args[0] <= 0 || args[0] < 1 ) return msg.reply(`Estas bien duro che `);
 
-            if(args[0]) {
+        if(args[0]) {
                 console.log("args[0]");
                 for (let i = 0; i < Res.length; i++) {
                     if(Res[i].Id_usuario === Mgsown) {
@@ -49,7 +49,7 @@ var MySQL = require('../a_modulos/mysql');
                         return msg.reply(`Se han depositado $${args[0]}`);
                     }
                 }
-            }
+        }
             msg.reply(`No se ha podido realizar el pago`);
         }
 }

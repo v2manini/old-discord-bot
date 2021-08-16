@@ -11,7 +11,7 @@ var MySQL = require('../a_modulos/mysql');
        Mgsown.toString()
        let Res = await MySQL.Realizar_Query("select * from cuentas;");
         //-----console.log(Mgsown);
-        console.table(Res);
+        //console.table(Res);
           for (let i = 0; i < Res.length; i++) {
             if(Res[i].Id_usuario === Mgsown) {
               return msg.reply('Ya esta registrado');

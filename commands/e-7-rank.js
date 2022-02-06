@@ -6,18 +6,27 @@ var MySQL = require('../a_modulos/mysql');
     aliases : ["rank","st","est","estadisticas","e-rank"],
       async execute (client,msg,args,Discord)  {
         let Res = await MySQL.Realizar_Query("select * from cuentas;");
-        console.table(Res);
+        let Output ="**Ranking**\n";
+        
+        Res.sort(function(a,b){
+          //console.log("A :\n",a);
+          //console.log("B :\n",b);
+          //Los ordena de mayor a menor
+          if(a.Billetera + a.Banco < b.Billetera + b.Banco ){
+            return 1;
+          }
+          if(a.Billetera + a.Banco >  b.Billetera + b.Banco ){
+            return -1;
+          }
+          return 0;
+        });
 
-       /* 
-       for (let i = 0; i < Res.length; i++) {
-            if(Res[i].Id_usuario === Mgsown) {
-                Number(Res[i].Banco) + Number(Res[i].Billetera);
-
-                
-            }
+        //console.log(Res);
+        for (let i = 0; i < Res.length; i++) {
+          Output +=`**${i+1}:** <@${Res[i].Id_usuario}> con *$${Res[i].Billetera+Res[i].Banco}*\n`
         }
-        */
-        //msg.reply(`https://tenor.com/view/explosion-happy-gif-14842488`)
+        msg.channel.send(Output);
+        //console.log(Output);
         }
 }
 

@@ -8,7 +8,7 @@
     "start": "nodemon index"
   },
   "keywords": [],
-  "author": "",
+  "author": "Valto",
   "license": "ISC",
   "dependencies": {
     "discord.js": "^12.5.3",

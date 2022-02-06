@@ -1,6 +1,7 @@
-/*
+
 const Discord = require("discord.js");
 
+/*
 function CreateDiscordEmbled(color,titulo,url,autor,desc,Thumbnail,Image,setFooter) {
 ---------------------
 
@@ -27,4 +28,13 @@ function CreateDiscordEmbled(color,titulo,url,autor,desc,Thumbnail,Image,setFoot
 
 exports.CreateDiscordEmbled = CreateDiscordEmbled;
 */
+
+function ShortEmbled() {
+	var Embled = new Discord.MessageEmbed()
+	.setColor('#56B6D7')
+	.setTitle('Votaciones')
+	.setDescription('Reaccioná para tener el rol')
+	.setImage('https://i2.wp.com/www.romaimperial.com/imagenes/Senado-Romano.jpg')
+	return Embled;
+}
 

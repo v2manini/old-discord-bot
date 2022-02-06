@@ -37,7 +37,7 @@ function Embled(Res,i,Discord) {
     { name: `** **`, value: `<@${Res[i].Id_usuario}>` },
     { name: 'Billetera', value: `$ ${Res[i].Billetera}`, inline: true },
     { name: 'Banco', value: `$ ${Res[i].Banco}`, inline: true },
-    { name: 'Deuda', value: `$ ${Res[i].deuda}`, inline: true },
+    //{ name: 'Deuda', value: `$ ${Res[i].deuda}`, inline: true },
     )
     //msg.channel.send(newEmbled);
     return newEmbled

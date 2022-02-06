@@ -1,23 +1,33 @@
 [
     {
-      "Nombre": "GOD",
+      "Nombre": "Director Supremo",
+      "Prov": "GOD",
       "Rol_id": "845779322563723315"
     },
     {
-      "Nombre": "MOD",
+      "Nombre": "Milicia",
+      "Prov": "MOD",
       "Rol_id": "854979027668566036"
     },
     {
-      "Nombre": "MUTED",
+      "Nombre": "Presionero",
+      "Prov": "Muteado",
       "Rol_id": "845779066435010571"
     },
     {
       "Nombre": "Votante",
-      "Rol_id": ""
+      "Prov": "Votante",
+      "Rol_id": "876701955534241822"
     },
     {
-      "Nombre": "Consul",
-      "Rol_id": ""
+      "Nombre": "Postulados",
+      "Prov": "Postulados",
+      "Rol_id": "876705084040446052"
+    },
+    {
+      "Nombre": "Consules",
+      "Prov": "Consul",
+      "Rol_id": "876701900941172766"
     }
     
   ]

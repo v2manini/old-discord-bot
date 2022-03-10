@@ -29,12 +29,21 @@ function CreateDiscordEmbled(color,titulo,url,autor,desc,Thumbnail,Image,setFoot
 exports.CreateDiscordEmbled = CreateDiscordEmbled;
 */
 
-function ShortEmbled() {
+function ShortEmbled(Color,Title,Description,Image) {
 	var Embled = new Discord.MessageEmbed()
-	.setColor('#56B6D7')
-	.setTitle('Votaciones')
-	.setDescription('Reaccioná para tener el rol')
-	.setImage('https://i2.wp.com/www.romaimperial.com/imagenes/Senado-Romano.jpg')
+	.setColor(Color)
+	.setTitle(Title)
+	.setDescription(Description)
+	.setImage(Image)
 	return Embled;
 }
 
+function FieldsEmbled(Color,Title,Field) {
+    const newEmbled = new Discord.MessageEmbed()
+    .setColor(Color)
+    .setTitle(Title)
+    .addFields(Field)
+    return newEmbled
+}
+
+module.exports = {ShortEmbled,FieldsEmbled}

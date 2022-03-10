@@ -31,7 +31,7 @@ var MySQL = require('../a_modulos/mysql');
 
 function Embled(Res,i,Discord) {
     const newEmbled = new Discord.MessageEmbed()
-    .setColor('#9CCF9C')
+    .setColor('#36C135')
     .setTitle(`**Balance de la cuenta**`)
     .addFields(
     { name: `** **`, value: `<@${Res[i].Id_usuario}>` },

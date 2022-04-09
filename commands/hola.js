@@ -1,9 +1,11 @@
+var Emblema = require('../a_modulos/x-Emdeds');
 module.exports = {
     name : "hola",
     Descrip : "Saluda",
     aliases : ["hola","h","test","te","t"],
     execute (client,msg,args,Discord) {
 
+ 
     //#region Msg pero en otros canales
         //console.log("msg.channel: ", msg.channel);
         //msg.channel.send(`https://tenor.com/view/explosion-happy-gif-14842488`) Manda un mensaje al canal acual 
@@ -54,7 +56,7 @@ module.exports = {
     //#region Tomar todos los mensajes de un canal
         let IdCanald = "854118658527592468";
         let canal25 = client.channels.cache.get(IdCanald); ;
-        let MaxMesg = 25;
+        let MaxMesg = 1;
         let MesgV = []
         canal25.messages.fetch({ limit: MaxMesg }).then(messages => {
             console.log(`Received ${messages.size} messages`);
@@ -67,5 +69,10 @@ module.exports = {
         });
     //#endregion
 
+    //#region Emblemas
+    let Descripc = `Descrip\r\nHola\r\n\r\nAAA`;
+
+    msg.channel.send(Emblema.ShortEmbled("#C13535","Titulo",Descripc,null));
+    //#endregion
     }
 }

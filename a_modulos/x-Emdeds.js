@@ -45,5 +45,26 @@ function FieldsEmbled(Color,Title,Field) {
     .addFields(Field)
     return newEmbled
 }
+function FullEmbled(Color,Title,Url,AutorName,AutorIconURL,AutorURL,Descrip,ThumbnailUrl,ObjFields,Field,FieldValue,Image,FooterText,FooterUrl) {
+    const newEmbled = new Discord.MessageEmbed()
+	.setColor(Color)
+	.setTitle(Title)
+	.setURL(Url)
+	.setAuthor( AutorName, AutorIconURL, AutorURL)
+	.setDescription(Descrip)
+	.setThumbnail(ThumbnailUrl)
+	/*.addFields(
+		{ name: 'Regular field title', value: 'Some value here' },
+		{ name: '\u200B', value: '\u200B' },
+		{ name: 'Inline field title', value: 'Some value here', inline: true },
+		{ name: 'Inline field title', value: 'Some value here', inline: true },
+	)*/
+	.addFields(ObjFields)
+	.addField(Field, FieldValue, true)
+	.setImage(Image)
+	.setTimestamp()
+	.setFooter(FooterText,FooterUrl )
+	return newEmbled;
+}
 
-module.exports = {ShortEmbled,FieldsEmbled}
+module.exports = {ShortEmbled,FieldsEmbled,FullEmbled}

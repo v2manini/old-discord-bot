@@ -54,19 +54,7 @@ module.exports = {
     //#endregion
     
     //#region Tomar todos los mensajes de un canal
-        let IdCanald = "854118658527592468";
-        let canal25 = client.channels.cache.get(IdCanald); ;
-        let MaxMesg = 1;
-        let MesgV = []
-        canal25.messages.fetch({ limit: MaxMesg }).then(messages => {
-            console.log(`Received ${messages.size} messages`);
-
-            //Iterate through the messages here with the variable "messages".
-            messages.forEach(message => 
-                MesgV.push(message.content)
-            );      
-            console.log(MesgV);
-        });
+  
     //#endregion
 
     //#region Emblemas

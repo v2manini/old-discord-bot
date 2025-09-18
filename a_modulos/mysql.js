@@ -26,6 +26,7 @@ async function Realizar_Query(query){
 	catch(err)
 	{
 		console.log(err);
+		String_A_Devolver = [];
 		
 	}
 	finally
